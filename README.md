@@ -26,20 +26,10 @@
 
 <br />
 
-<table width="880" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mowkpa/Mern_EndTerm_Project">
-        <img src="./assets/project-slotsync.svg" width="432" alt="SlotSync — Smart Campus Room & Lab Booking" />
-      </a>
-    </td>
-    <td width="50%" valign="top" align="right">
-      <a href="https://github.com/mowkpa/Semester-3-end-term-project">
-        <img src="./assets/project-studycompanion.svg" width="432" alt="AI Study Companion — Gemini AI Learning Workspace" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/mowkpa/Mern_EndTerm_Project"><img src="./assets/project-slotsync.svg" width="49%" alt="SlotSync — Smart Campus Room & Lab Booking" /></a>
+  <a href="https://github.com/mowkpa/Semester-3-end-term-project"><img src="./assets/project-studycompanion.svg" width="49%" alt="AI Study Companion — Gemini AI Learning Workspace" /></a>
+</p>
 
 <br />
 
