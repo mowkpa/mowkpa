@@ -64,10 +64,10 @@
         <rect x="320" y="74" width="50" height="16" rx="4" fill="#161b22" stroke="#30363d" stroke-width="0.6"/>
       </g>
 
-      <!-- Pulsing live NOW marker -->
+      <!-- Subtle pulsing live NOW marker in column gutter -->
       <g class="nowLine">
-        <line x1="172" y1="24" x2="172" y2="94" stroke="#38bdf8" stroke-width="1.6"/>
-        <circle cx="172" cy="24" r="3" fill="#38bdf8"/>
+        <line x1="184" y1="22" x2="184" y2="95" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.48"/>
+        <circle cx="184" cy="22" r="2.8" fill="#38bdf8" opacity="0.9"/>
       </g>
     </g>
 

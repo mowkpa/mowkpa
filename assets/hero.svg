@@ -60,7 +60,7 @@
     <text x="44" y="142" class="sans" font-size="16" font-weight="400" fill="#9da7b3">
       Full-stack &amp; AI developer. I build systems that ship.
     </text>
-    <rect class="cursor" x="444" y="128" width="9" height="18" rx="1.5" fill="#38bdf8"/>
+    <rect class="cursor" x="412" y="128" width="9" height="18" rx="1.5" fill="#38bdf8"/>
 
     <!-- Core Stack Pills -->
     <g transform="translate(44, 166)">
