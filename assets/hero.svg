@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" role="img" aria-label="Moksh — Full-stack and AI developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#0f1520"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="76%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#34d399" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#30363d" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="879" height="271" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+    @keyframes pulseRing { 0% { r: 24; opacity: 0.55; } 100% { r: 78; opacity: 0; } }
+    @keyframes barWave { 0%, 100% { transform: scaleY(0.32); } 50% { transform: scaleY(1); } }
+    @keyframes dashMove { to { stroke-dashoffset: -28; } }
+    @keyframes nodeFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    .cursor { animation: blink 1.1s infinite; }
+    .ring1 { animation: pulseRing 3.6s ease-out infinite; }
+    .ring2 { animation: pulseRing 3.6s ease-out 1.8s infinite; }
+    .flow { stroke-dasharray: 5 9; animation: dashMove 1.8s linear infinite; }
+    .bar { transform-box: fill-box; transform-origin: center; animation: barWave 1.45s ease-in-out infinite; }
+    .flt1 { animation: nodeFloat 3.4s ease-in-out infinite; }
+    .flt2 { animation: nodeFloat 3.4s ease-in-out 0.9s infinite; }
+    .flt3 { animation: nodeFloat 3.4s ease-in-out 1.8s infinite; }
+    .flt4 { animation: nodeFloat 3.4s ease-in-out 2.5s infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="880" height="272" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="880" height="272" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="880" height="272" fill="url(#glowCyan)"/>
+    <rect x="0" y="0" width="880" height="3" fill="url(#accentBar)"/>
+
+    <!-- LEFT: IDENTITY -->
+    <text x="44" y="54" class="mono" font-size="14" font-weight="600" fill="#fbbf24">$ whoami</text>
+    <text x="44" y="108" class="sans" font-size="52" font-weight="800" fill="#f0f6fc" letter-spacing="-1.2">Moksh</text>
+
+    <text x="44" y="142" class="sans" font-size="16" font-weight="400" fill="#9da7b3">
+      Full-stack &amp; AI developer. I build systems that ship.
+    </text>
+    <rect class="cursor" x="444" y="128" width="9" height="18" rx="1.5" fill="#38bdf8"/>
+
+    <!-- Core Stack Pills -->
+    <g transform="translate(44, 166)">
+      <rect x="0" y="0" width="92" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="46" y="18.5" text-anchor="middle" class="mono" font-size="11.5" fill="#38bdf8">TypeScript</text>
+
+      <rect x="100" y="0" width="60" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="130" y="18.5" text-anchor="middle" class="mono" font-size="11.5" fill="#e6edf3">React</text>
+
+      <rect x="168" y="0" width="70" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="203" y="18.5" text-anchor="middle" class="mono" font-size="11.5" fill="#e6edf3">Next.js</text>
+
+      <rect x="246" y="0" width="70" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="281" y="18.5" text-anchor="middle" class="mono" font-size="11.5" fill="#34d399">Node.js</text>
+
+      <rect x="324" y="0" width="70" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="359" y="18.5" text-anchor="middle" class="mono" font-size="11.5" fill="#fbbf24">FastAPI</text>
+
+      <rect x="402" y="0" width="76" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="440" y="18.5" text-anchor="middle" class="mono" font-size="11.5" fill="#c9d1d9">MongoDB</text>
+    </g>
+
+    <!-- Subtle metadata line -->
+    <g transform="translate(44, 219)">
+      <circle cx="5" cy="-4" r="3.5" fill="#34d399"/>
+      <text x="16" y="0" class="sans" font-size="12.5" font-weight="500" fill="#c9d1d9">Scaler School of Technology  ·  IIT Madras</text>
+      <text x="16" y="20" class="mono" font-size="11" fill="#6e7681">4 pinned builds  ·  2 live deployments  ·  @mowkpa</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="556" y1="38" x2="556" y2="234" stroke="#21262d" stroke-width="1"/>
+
+    <!-- RIGHT: ANIMATED SYSTEM GRAPH & SIGNAL VISUAL -->
+    <g transform="translate(718, 118)">
+      <!-- Concentric radar rings -->
+      <circle class="ring1" cx="0" cy="0" r="24" fill="none" stroke="#38bdf8" stroke-width="1.2"/>
+      <circle class="ring2" cx="0" cy="0" r="24" fill="none" stroke="#34d399" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="78" fill="none" stroke="#21262d" stroke-width="1" stroke-dasharray="3 5"/>
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#30363d" stroke-width="1"/>
+
+      <!-- Animated connection paths -->
+      <line class="flow" x1="-76" y1="-44" x2="0" y2="0" stroke="#38bdf8" stroke-width="1.5" opacity="0.8"/>
+      <line class="flow" x1="76" y1="-44" x2="0" y2="0" stroke="#34d399" stroke-width="1.5" opacity="0.8"/>
+      <line class="flow" x1="-76" y1="44" x2="0" y2="0" stroke="#fbbf24" stroke-width="1.5" opacity="0.8"/>
+      <line class="flow" x1="76" y1="44" x2="0" y2="0" stroke="#38bdf8" stroke-width="1.5" opacity="0.8"/>
+
+      <!-- Central Hub -->
+      <circle cx="0" cy="0" r="24" fill="#161b22" stroke="#38bdf8" stroke-width="2"/>
+      <text x="0" y="-1" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#f0f6fc">SHIP</text>
+      <text x="0" y="11" text-anchor="middle" class="mono" font-size="7.5" fill="#34d399">v2.6</text>
+
+      <!-- Corner Nodes -->
+      <g class="flt1">
+        <rect x="-106" y="-60" width="60" height="28" rx="7" fill="#161b22" stroke="#38bdf8" stroke-width="1.2"/>
+        <text x="-76" y="-42" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#38bdf8">UI · UX</text>
+      </g>
+      <g class="flt2">
+        <rect x="46" y="-60" width="60" height="28" rx="7" fill="#161b22" stroke="#34d399" stroke-width="1.2"/>
+        <text x="76" y="-42" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#34d399">AI · LLM</text>
+      </g>
+      <g class="flt3">
+        <rect x="-106" y="32" width="60" height="28" rx="7" fill="#161b22" stroke="#fbbf24" stroke-width="1.2"/>
+        <text x="-76" y="50" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#fbbf24">API</text>
+      </g>
+      <g class="flt4">
+        <rect x="46" y="32" width="60" height="28" rx="7" fill="#161b22" stroke="#a78bfa" stroke-width="1.2"/>
+        <text x="76" y="50" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#c4b5fd">DATA</text>
+      </g>
+    </g>
+
+    <!-- Bottom Equalizer Pulse on Right -->
+    <g transform="translate(612, 206)">
+      <rect class="bar" x="0"   y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.00s"/>
+      <rect class="bar" x="9"   y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.12s"/>
+      <rect class="bar" x="18"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.24s"/>
+      <rect class="bar" x="27"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.36s"/>
+      <rect class="bar" x="36"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.48s"/>
+      <rect class="bar" x="45"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.60s"/>
+      <rect class="bar" x="54"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.72s"/>
+      <rect class="bar" x="63"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.54s"/>
+      <rect class="bar" x="72"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.40s"/>
+      <rect class="bar" x="81"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.22s"/>
+      <rect class="bar" x="90"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.10s"/>
+      <rect class="bar" x="99"  y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.30s"/>
+      <rect class="bar" x="108" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.50s"/>
+      <rect class="bar" x="117" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.66s"/>
+      <rect class="bar" x="126" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.44s"/>
+      <rect class="bar" x="135" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.28s"/>
+      <rect class="bar" x="144" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.14s"/>
+      <rect class="bar" x="153" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.38s"/>
+      <rect class="bar" x="162" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.56s"/>
+      <rect class="bar" x="171" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.20s"/>
+      <rect class="bar" x="180" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.08s"/>
+      <rect class="bar" x="189" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.32s"/>
+      <rect class="bar" x="198" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.46s"/>
+      <rect class="bar" x="207" y="0" width="4" height="26" rx="2" fill="url(#waveGrad)" style="animation-delay:0.62s"/>
+    </g>
+    <text x="718" y="250" text-anchor="middle" class="mono" font-size="10.5" fill="#6e7681">recoverai  ·  slotsync  ·  study-ai  ·  shopkart</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="271" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

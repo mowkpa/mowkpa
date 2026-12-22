@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="278" viewBox="0 0 432 278" role="img" aria-label="AI Study Companion — Learning Workspace with Gemini AI">
+  <defs>
+    <clipPath id="scClip">
+      <rect x="0.5" y="0.5" width="431" height="277" rx="12"/>
+    </clipPath>
+    <linearGradient id="gemGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    @keyframes ringProg { 0% { stroke-dashoffset: 68; } 50% { stroke-dashoffset: 18; } 100% { stroke-dashoffset: 68; } }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .pomo { stroke-dasharray: 176; animation: ringProg 6s ease-in-out infinite; }
+    .spark { animation: dotPulse 1.8s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#scClip)">
+    <rect x="0" y="0" width="432" height="278" fill="#0d1117"/>
+    <rect x="0" y="0" width="432" height="2.5" fill="url(#gemGrad)" opacity="0.9"/>
+
+    <!-- Top Metadata -->
+    <text x="24" y="30" class="mono" font-size="11" fill="#8b949e">// ai · react 19 · firebase</text>
+    <rect x="338" y="15" width="72" height="22" rx="11" fill="#0d261e" stroke="#238636"/>
+    <circle class="spark" cx="350" cy="26" r="2.8" fill="#34d399"/>
+    <text x="379" y="29.5" text-anchor="middle" class="mono" font-size="10" fill="#34d399">live</text>
+
+    <!-- Title + Desc -->
+    <text x="24" y="64" class="sans" font-size="25" font-weight="800" fill="#f0f6fc" letter-spacing="-0.4">AI Study Companion</text>
+    <text x="24" y="86" class="sans" font-size="12.5" fill="#9da7b3">Pomodoro planner, spaced-repetition flashcards,</text>
+    <text x="24" y="103" class="sans" font-size="12.5" fill="#9da7b3">AI quiz generator &amp; Gemini chat tutor workspace.</text>
+
+    <!-- Mini Workspace Visual -->
+    <g transform="translate(24, 120)">
+      <rect x="0" y="0" width="384" height="100" rx="8" fill="#0a0f14" stroke="#262c36"/>
+
+      <!-- Pomodoro Ring -->
+      <g transform="translate(56, 50)">
+        <circle cx="0" cy="0" r="28" fill="none" stroke="#1f2937" stroke-width="5"/>
+        <circle class="pomo" cx="0" cy="0" r="28" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" transform="rotate(-90)"/>
+        <text x="0" y="3" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#f0f6fc">25:00</text>
+        <text x="0" y="14" text-anchor="middle" class="mono" font-size="7" fill="#6e7681">FOCUS</text>
+      </g>
+
+      <line x1="108" y1="16" x2="108" y2="84" stroke="#21262d"/>
+
+      <!-- Mini Gemini Chat & Modules -->
+      <g transform="translate(122, 16)" class="mono" font-size="9.5">
+        <rect x="0" y="0" width="246" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+        <text x="10" y="14.5" fill="#c9d1d9">✦ "Quiz me on OS deadlocks"</text>
+
+        <rect x="0" y="28" width="246" height="22" rx="5" fill="#111d2e" stroke="#38bdf8" stroke-width="0.7"/>
+        <circle class="spark" cx="12" cy="39" r="2.6" fill="#38bdf8"/>
+        <text x="22" y="42.5" fill="#7dd3fc">Gemini: Generated 5 MCQs from notes</text>
+
+        <rect x="0" y="56" width="76" height="18" rx="4" fill="#1a1829" stroke="#a78bfa" stroke-width="0.7"/>
+        <text x="38" y="68" text-anchor="middle" font-size="8.5" fill="#c4b5fd">Flashcards</text>
+
+        <rect x="84" y="56" width="76" height="18" rx="4" fill="#0d261e" stroke="#34d399" stroke-width="0.7"/>
+        <text x="122" y="68" text-anchor="middle" font-size="8.5" fill="#6ee7b7">Notes CRUD</text>
+
+        <rect x="168" y="56" width="78" height="18" rx="4" fill="#2a200e" stroke="#fbbf24" stroke-width="0.7"/>
+        <text x="207" y="68" text-anchor="middle" font-size="8.5" fill="#fde68a">Progress</text>
+      </g>
+    </g>
+
+    <!-- Stack Pills -->
+    <g transform="translate(24, 236)" class="mono" font-size="10.5">
+      <rect x="0" y="0" width="70" height="24" rx="5" fill="#161b22" stroke="#30363d"/>
+      <text x="35" y="15.5" text-anchor="middle" fill="#e6edf3">React 19</text>
+
+      <rect x="76" y="0" width="58" height="24" rx="5" fill="#161b22" stroke="#30363d"/>
+      <text x="105" y="15.5" text-anchor="middle" fill="#c4b5fd">Vite 8</text>
+
+      <rect x="140" y="0" width="70" height="24" rx="5" fill="#161b22" stroke="#30363d"/>
+      <text x="175" y="15.5" text-anchor="middle" fill="#fbbf24">Firebase</text>
+
+      <rect x="216" y="0" width="76" height="24" rx="5" fill="#161b22" stroke="#30363d"/>
+      <text x="254" y="15.5" text-anchor="middle" fill="#38bdf8">Gemini AI</text>
+
+      <rect x="298" y="0" width="70" height="24" rx="5" fill="#161b22" stroke="#30363d"/>
+      <text x="333" y="15.5" text-anchor="middle" fill="#34d399">Recharts</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="431" height="277" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
