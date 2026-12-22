@@ -45,29 +45,80 @@ WEEKDAY_NAMES = [
 
 
 def fetch_contributions(username: str) -> tuple[list[tuple[dt.date, int, int]], int]:
+    # Prefer GitHub GraphQL API when running inside GitHub Actions (reliable & includes exact daily counts)
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        try:
+            import json
+
+            query = """
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks {
+                      contributionDays {
+                        date
+                        contributionCount
+                        contributionLevel
+                      }
+                    }
+                  }
+                }
+              }
+            }
+            """
+            payload = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
+            gql_req = urllib.request.Request(
+                "https://api.github.com/graphql",
+                data=payload,
+                headers={
+                    "Authorization": f"bearer {token}",
+                    "Content-Type": "application/json",
+                    "User-Agent": "mowkpa-skyline-generator/1.0",
+                },
+            )
+            with urllib.request.urlopen(gql_req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+            level_map = {
+                "NONE": 0,
+                "FIRST_QUARTILE": 1,
+                "SECOND_QUARTILE": 2,
+                "THIRD_QUARTILE": 3,
+                "FOURTH_QUARTILE": 4,
+            }
+            days_gql: list[tuple[dt.date, int, int]] = []
+            for week in cal["weeks"]:
+                for item in week["contributionDays"]:
+                    d = dt.date.fromisoformat(item["date"])
+                    cnt = int(item["contributionCount"])
+                    lvl = level_map.get(item["contributionLevel"], 0)
+                    days_gql.append((d, lvl, cnt))
+            if days_gql:
+                days_gql.sort(key=lambda x: x[0])
+                return days_gql, int(cal["totalContributions"])
+        except Exception as exc:
+            print(f"GraphQL fallback skipped: {exc}", file=sys.stderr)
+
     url = f"https://github.com/users/{username}/contributions"
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "mowkpa-skyline-generator/1.0"},
+        headers={
+            "User-Agent": "Mozilla/5.0 (compatible; mowkpa-skyline-generator/1.0)",
+            "Accept": "text/html,application/xhtml+xml",
+        },
     )
     with urllib.request.urlopen(req, timeout=20) as resp:
         html = resp.read().decode("utf-8", errors="ignore")
 
-    # Parse total contributions headline
     total_match = re.search(
         r"([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year",
         html,
         re.IGNORECASE,
     )
     total_count = int(total_match.group(1).replace(",", "")) if total_match else 0
-
-    # Extract each calendar cell: data-date="YYYY-MM-DD" ... data-level="0..4"
-    cell_pattern = re.compile(
-        r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="([0-4])"[^>]*id="([^"]+)"'
-    )
-    alt_pattern = re.compile(
-        r'id="([^"]+)"[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="([0-4])"'
-    )
 
     id_to_count: dict[str, int] = {}
     for tooltip_m in re.finditer(
@@ -80,21 +131,21 @@ def fetch_contributions(username: str) -> tuple[list[tuple[dt.date, int, int]], 
         id_to_count[cid] = int(num_m.group(1)) if num_m else 0
 
     entries: dict[dt.date, tuple[int, int]] = {}
-    for m in cell_pattern.finditer(html):
-        d = dt.date.fromisoformat(m.group(1))
-        lvl = int(m.group(2))
-        cnt = id_to_count.get(m.group(3), lvl)
+    # Match each <td ...> tag independently so attribute order/newlines never break parsing
+    for tag_m in re.finditer(r"<td\b[^>]*>", html, re.DOTALL | re.IGNORECASE):
+        tag = tag_m.group(0)
+        dm = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', tag)
+        lm = re.search(r'data-level="([0-4])"', tag)
+        if not dm or not lm:
+            continue
+        im = re.search(r'id="([^"]+)"', tag)
+        d = dt.date.fromisoformat(dm.group(1))
+        lvl = int(lm.group(1))
+        cnt = id_to_count.get(im.group(1), lvl) if im else lvl
         entries[d] = (lvl, cnt)
 
     if not entries:
-        for m in alt_pattern.finditer(html):
-            d = dt.date.fromisoformat(m.group(2))
-            lvl = int(m.group(3))
-            cnt = id_to_count.get(m.group(1), lvl)
-            entries[d] = (lvl, cnt)
-
-    if not entries:
-        raise RuntimeError("Could not parse contribution cells from GitHub HTML")
+        raise RuntimeError(f"Could not parse contribution cells from GitHub HTML (len={len(html)})")
 
     days = sorted((d, lv, cn) for d, (lv, cn) in entries.items())
     if total_count == 0:
@@ -191,7 +242,7 @@ def render_svg(days: list[tuple[dt.date, int, int]], total_count: int) -> str:
     callout_svg = ""
     if peak_xy is not None:
         px, py, ph = peak_xy
-        top_y = py - ph - 14
+        top_y = py - ph - 22
         callout_svg = (
             f'<g class="floatTip">'
             f'<line x1="{px:.1f}" y1="{py - ph - 3:.1f}" x2="{px:.1f}" y2="{top_y + 1:.1f}" stroke="#fbbf24" stroke-width="1" stroke-dasharray="2 2"/>'
