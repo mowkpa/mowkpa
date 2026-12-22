@@ -30,6 +30,7 @@ jobs:
       - name: Generate 3D Contribution Skyline SVG
         env:
           GH_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ github.token }}
           SKYLINE_OUTPUT: assets/skyline.svg
         run: python .github/scripts/generate_skyline.py
 
