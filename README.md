@@ -1,51 +1,23 @@
-# Moksh
+<a href="https://github.com/mowkpa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Moksh, full-stack and AI developer. Open to full-stack and AI internships."></picture></a>
 
-**Full-stack & AI developer** building payment recovery tools, campus scheduling software and study apps.<br>
-Scaler School of Technology · IIT Madras · Open to full-stack and AI internships<br>
-[GitHub](https://github.com/mowkpa) · [Get in touch](https://github.com/mowkpa/mowkpa/issues/new) (public)
+<p align="center"><a href="https://github.com/mowkpa/mowkpa/issues/new"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reach-dark.svg"><img src="assets/reach-light.svg" width="54%" alt="Contact Moksh publicly on GitHub"></picture></a></p>
 
-## Selected projects
+<a href="https://github.com/mowkpa/Razorpay.Buildathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recoverai-dark.svg"><img src="assets/recoverai-light.svg" width="100%" alt="RecoverAI checks simulated failed payments against policy, limits retries and routes exceptions to human review. Next.js, TypeScript, FastAPI and SQLAlchemy."></picture></a>
 
-### [RecoverAI](https://github.com/mowkpa/Razorpay.Buildathon)
+<p align="center"><a href="https://recoverai-mowkpa.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/Razorpay.Buildathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
 
-<a href="https://github.com/mowkpa/Razorpay.Buildathon"><img align="right" width="164" src="assets/recoverai.png" alt="RecoverAI dashboard with simulated payment failures and recovery actions"></a>
+<a href="https://github.com/mowkpa/Mern_EndTerm_Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slotsync-dark.svg"><img src="assets/slotsync-light.svg" width="100%" alt="SlotSync prevents double bookings using MongoDB indexes. React, Express and Socket.IO."></picture></a>
 
-Routes simulated payment failures to retries or human review. A state machine limits retries. The API verifies webhook signatures and detects replays.
+<p align="center"><a href="https://vite-project-sandy-one.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/Mern_EndTerm_Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
 
-Next.js · TypeScript · FastAPI · SQLAlchemy<br>
-[Run locally](https://github.com/mowkpa/Razorpay.Buildathon#local-setup) · [Code](https://github.com/mowkpa/Razorpay.Buildathon)
+<a href="https://github.com/mowkpa/Semester-3-end-term-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/study-dark.svg"><img src="assets/study-light.svg" width="100%" alt="AI Study Companion turns notes into flashcards and quizzes with React, Gemini, Firebase Auth and Firestore."></picture></a>
 
-### [SlotSync](https://github.com/mowkpa/Mern_EndTerm_Project)
+<p align="center"><a href="https://semester-3-end-term-project.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/Semester-3-end-term-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
 
-<a href="https://github.com/mowkpa/Mern_EndTerm_Project"><img align="right" width="164" src="assets/slotsync.png" alt="SlotSync dashboard with a sample reservation and room availability"></a>
+<a href="https://github.com/mowkpa/ShopKart"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shopkart-dark.svg"><img src="assets/shopkart-light.svg" width="100%" alt="ShopKart checks prices and stock and verifies Razorpay signatures against stored orders. React, Express and MongoDB. Guest demo simulates checkout."></picture></a>
 
-Books campus rooms and manages waitlists. Two partial unique indexes prevent simultaneous requests from double-booking a room or a student.
+<p align="center"><a href="https://shopkart-mowkpa.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/ShopKart"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
 
-React · Express · MongoDB · Socket.IO<br>
-[Live demo](https://vite-project-sandy-one.vercel.app/) · [Code](https://github.com/mowkpa/Mern_EndTerm_Project)
+<a href="https://github.com/mowkpa?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Python, Node.js, Tailwind CSS, Git, pytest, Vitest, Supertest, SQLite"></picture></a>
 
-### [AI Study Companion](https://github.com/mowkpa/Semester-3-end-term-project)
-
-<a href="https://github.com/mowkpa/Semester-3-end-term-project"><img align="right" width="164" src="assets/study.png" alt="AI Study Companion sign-in screen and study tools"></a>
-
-Turns notes into flashcards and quizzes. The app parses Gemini’s JSON output and saves each card with the learner’s ID in Firestore.
-
-React · JavaScript · Gemini · Firebase Auth · Firestore<br>
-[Live demo](https://semester-3-end-term-project.vercel.app/) · [Code](https://github.com/mowkpa/Semester-3-end-term-project)
-
-### [ShopKart](https://github.com/mowkpa/ShopKart)
-
-<a href="https://github.com/mowkpa/ShopKart"><img align="right" width="164" src="assets/shopkart.png" alt="ShopKart account home with catalog, wishlist, cart and order shortcuts"></a>
-
-Connects a product catalog, cart and checkout. The server rechecks prices and stock, then snapshots each order. Checkout verifies the Razorpay signature against the stored order ID.
-
-React · Express · MongoDB · Razorpay<br>
-[Run locally](https://github.com/mowkpa/ShopKart#local-setup) · [Code](https://github.com/mowkpa/ShopKart)
-
-## Skills
-
-**Languages** · TypeScript, JavaScript, Python<br>
-**Web** · React, Next.js, Node.js, Express, FastAPI<br>
-**Data and testing** · MongoDB, Firestore, SQLAlchemy, pytest, Vitest
-
-**Contact** · [Start a public conversation on GitHub](https://github.com/mowkpa/mowkpa/issues/new)
+<a href="https://github.com/mowkpa/mowkpa/issues/new"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" width="100%" alt="Start a public conversation with Moksh on GitHub"></picture></a>
