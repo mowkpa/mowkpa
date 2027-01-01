@@ -16,13 +16,13 @@ from collections import Counter
 USERNAME = os.environ.get("GH_USERNAME", "mowkpa")
 OUTPUT_PATH = os.environ.get("SKYLINE_OUTPUT", "assets/skyline.svg")
 
-# Palette matched to Moksh's profile theme (Sky -> Emerald -> Amber)
+# Palette matched to Moksh's profile theme (navy to cyan)
 LEVEL_COLORS = {
     0: ("#161b22", "#11161d", "#0e1319"),  # top, left, right
-    1: ("#0e4a5f", "#0a3646", "#082936"),
-    2: ("#2dd4bf", "#1f9c8d", "#167469"),
-    3: ("#38bdf8", "#2388b8", "#186287"),
-    4: ("#fbbf24", "#c99416", "#966d0c"),
+    1: ("#123951", "#102D40", "#0D2332"),
+    2: ("#1B6286", "#154965", "#10374D"),
+    3: ("#278DBB", "#1C688E", "#164D69"),
+    4: ("#38BDF8", "#2990BD", "#1F6C8E"),
 }
 
 LEVEL_HEIGHTS = {
@@ -245,9 +245,9 @@ def render_svg(days: list[tuple[dt.date, int, int]], total_count: int) -> str:
         top_y = py - ph - 22
         callout_svg = (
             f'<g class="floatTip">'
-            f'<line x1="{px:.1f}" y1="{py - ph - 3:.1f}" x2="{px:.1f}" y2="{top_y + 1:.1f}" stroke="#fbbf24" stroke-width="1" stroke-dasharray="2 2"/>'
-            f'<circle cx="{px:.1f}" cy="{py - ph - 2:.1f}" r="2.6" fill="#fbbf24"/>'
-            f'<text x="{px:.1f}" y="{top_y - 4:.1f}" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#fbbf24">{busiest_label}</text>'
+            f'<line x1="{px:.1f}" y1="{py - ph - 3:.1f}" x2="{px:.1f}" y2="{top_y + 1:.1f}" stroke="#38BDF8" stroke-width="1" stroke-dasharray="2 2"/>'
+            f'<circle cx="{px:.1f}" cy="{py - ph - 2:.1f}" r="2.6" fill="#38BDF8"/>'
+            f'<text x="{px:.1f}" y="{top_y - 4:.1f}" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">{busiest_label}</text>'
             f'</g>'
         )
 
@@ -289,10 +289,10 @@ def render_svg(days: list[tuple[dt.date, int, int]], total_count: int) -> str:
     <g transform="translate(28, 232)" class="mono" font-size="10" fill="#6e7681">
       <text x="0" y="9">less</text>
       <rect x="30" y="1" width="9" height="9" rx="2" fill="#161b22" stroke="#262c36"/>
-      <rect x="42" y="1" width="9" height="9" rx="2" fill="#0e4a5f"/>
-      <rect x="54" y="1" width="9" height="9" rx="2" fill="#2dd4bf"/>
-      <rect x="66" y="1" width="9" height="9" rx="2" fill="#38bdf8"/>
-      <rect x="78" y="1" width="9" height="9" rx="2" fill="#fbbf24"/>
+      <rect x="42" y="1" width="9" height="9" rx="2" fill="#123951"/>
+      <rect x="54" y="1" width="9" height="9" rx="2" fill="#1B6286"/>
+      <rect x="66" y="1" width="9" height="9" rx="2" fill="#278DBB"/>
+      <rect x="78" y="1" width="9" height="9" rx="2" fill="#38BDF8"/>
       <text x="93" y="9">more</text>
     </g>
 
@@ -304,11 +304,11 @@ def render_svg(days: list[tuple[dt.date, int, int]], total_count: int) -> str:
       <text x="0" y="51" class="mono" font-size="10" fill="#6e7681">in the last 12 months</text>
 
       <text x="0" y="88" class="mono" font-size="11" fill="#8b949e">busiest day</text>
-      <text x="0" y="114" class="sans" font-size="23" font-weight="800" fill="#fbbf24">{busiest_label}</text>
+      <text x="0" y="114" class="sans" font-size="23" font-weight="800" fill="#38BDF8">{busiest_label}</text>
       <text x="0" y="130" class="mono" font-size="10" fill="#6e7681">{busiest_sub}</text>
 
       <text x="0" y="162" class="mono" font-size="11" fill="#8b949e">most active on</text>
-      <text x="0" y="186" class="sans" font-size="21" font-weight="800" fill="#38bdf8">{active_day_label}</text>
+      <text x="0" y="186" class="sans" font-size="21" font-weight="800" fill="#38BDF8">{active_day_label}</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="879" height="257" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>

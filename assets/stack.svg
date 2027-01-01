@@ -18,25 +18,25 @@
       <text x="0" y="12" class="sans" font-size="13" font-weight="600" fill="#8b949e">Languages</text>
       <g transform="translate(128, -7)" class="mono" font-size="11.5">
         <rect x="0" y="0" width="106" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="13" cy="14" r="3.5" fill="#f7df1e"/><text x="24" y="18" fill="#e6edf3">JavaScript</text>
+        <circle cx="13" cy="14" r="3.5" fill="#38BDF8"/><text x="24" y="18" fill="#e6edf3">JavaScript</text>
 
         <rect x="114" y="0" width="106" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="127" cy="14" r="3.5" fill="#3178c6"/><text x="138" y="18" fill="#e6edf3">TypeScript</text>
+        <circle cx="127" cy="14" r="3.5" fill="#38BDF8"/><text x="138" y="18" fill="#e6edf3">TypeScript</text>
 
         <rect x="228" y="0" width="78" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="241" cy="14" r="3.5" fill="#3776ab"/><text x="252" y="18" fill="#e6edf3">Python</text>
+        <circle cx="241" cy="14" r="3.5" fill="#38BDF8"/><text x="252" y="18" fill="#e6edf3">Python</text>
 
         <rect x="314" y="0" width="66" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="327" cy="14" r="3.5" fill="#f89820"/><text x="338" y="18" fill="#e6edf3">Java</text>
+        <circle cx="327" cy="14" r="3.5" fill="#38BDF8"/><text x="338" y="18" fill="#e6edf3">Java</text>
 
         <rect x="388" y="0" width="70" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="401" cy="14" r="3.5" fill="#e34f26"/><text x="412" y="18" fill="#e6edf3">HTML5</text>
+        <circle cx="401" cy="14" r="3.5" fill="#38BDF8"/><text x="412" y="18" fill="#e6edf3">HTML5</text>
 
         <rect x="466" y="0" width="66" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="479" cy="14" r="3.5" fill="#38bdf8"/><text x="490" y="18" fill="#e6edf3">CSS3</text>
+        <circle cx="479" cy="14" r="3.5" fill="#38BDF8"/><text x="490" y="18" fill="#e6edf3">CSS3</text>
 
         <rect x="540" y="0" width="62" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="553" cy="14" r="3.5" fill="#34d399"/><text x="564" y="18" fill="#e6edf3">SQL</text>
+        <circle cx="553" cy="14" r="3.5" fill="#38BDF8"/><text x="564" y="18" fill="#e6edf3">SQL</text>
       </g>
     </g>
 
@@ -47,25 +47,25 @@
       <text x="0" y="12" class="sans" font-size="13" font-weight="600" fill="#8b949e">Frontend</text>
       <g transform="translate(128, -7)" class="mono" font-size="11.5">
         <rect x="0" y="0" width="84" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="13" cy="14" r="3.5" fill="#61dafb"/><text x="24" y="18" fill="#e6edf3">React 19</text>
+        <circle cx="13" cy="14" r="3.5" fill="#38BDF8"/><text x="24" y="18" fill="#e6edf3">React 19</text>
 
         <rect x="92" y="0" width="96" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
         <circle cx="105" cy="14" r="3.5" fill="#f0f6fc"/><text x="116" y="18" fill="#e6edf3">Next.js 14</text>
 
         <rect x="196" y="0" width="62" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="209" cy="14" r="3.5" fill="#a78bfa"/><text x="220" y="18" fill="#e6edf3">Vite</text>
+        <circle cx="209" cy="14" r="3.5" fill="#38BDF8"/><text x="220" y="18" fill="#e6edf3">Vite</text>
 
         <rect x="266" y="0" width="76" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="279" cy="14" r="3.5" fill="#764abc"/><text x="290" y="18" fill="#e6edf3">Redux</text>
+        <circle cx="279" cy="14" r="3.5" fill="#38BDF8"/><text x="290" y="18" fill="#e6edf3">Redux</text>
 
         <rect x="350" y="0" width="118" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="363" cy="14" r="3.5" fill="#38bdf8"/><text x="374" y="18" fill="#e6edf3">Tailwind CSS</text>
+        <circle cx="363" cy="14" r="3.5" fill="#38BDF8"/><text x="374" y="18" fill="#e6edf3">Tailwind CSS</text>
 
         <rect x="476" y="0" width="126" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="489" cy="14" r="3.5" fill="#f472b6"/><text x="500" y="18" fill="#e6edf3">Framer Motion</text>
+        <circle cx="489" cy="14" r="3.5" fill="#38BDF8"/><text x="500" y="18" fill="#e6edf3">Framer Motion</text>
 
         <rect x="610" y="0" width="90" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="623" cy="14" r="3.5" fill="#fbbf24"/><text x="634" y="18" fill="#e6edf3">Recharts</text>
+        <circle cx="623" cy="14" r="3.5" fill="#38BDF8"/><text x="634" y="18" fill="#e6edf3">Recharts</text>
       </g>
     </g>
 
@@ -76,22 +76,22 @@
       <text x="0" y="12" class="sans" font-size="13" font-weight="600" fill="#8b949e">Backend</text>
       <g transform="translate(128, -7)" class="mono" font-size="11.5">
         <rect x="0" y="0" width="80" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="13" cy="14" r="3.5" fill="#34d399"/><text x="24" y="18" fill="#e6edf3">Node.js</text>
+        <circle cx="13" cy="14" r="3.5" fill="#38BDF8"/><text x="24" y="18" fill="#e6edf3">Node.js</text>
 
         <rect x="88" y="0" width="80" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
         <circle cx="101" cy="14" r="3.5" fill="#9da7b3"/><text x="112" y="18" fill="#e6edf3">Express</text>
 
         <rect x="176" y="0" width="80" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="189" cy="14" r="3.5" fill="#2dd4bf"/><text x="200" y="18" fill="#e6edf3">FastAPI</text>
+        <circle cx="189" cy="14" r="3.5" fill="#38BDF8"/><text x="200" y="18" fill="#e6edf3">FastAPI</text>
 
         <rect x="264" y="0" width="94" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="277" cy="14" r="3.5" fill="#38bdf8"/><text x="288" y="18" fill="#e6edf3">Socket.IO</text>
+        <circle cx="277" cy="14" r="3.5" fill="#38BDF8"/><text x="288" y="18" fill="#e6edf3">Socket.IO</text>
 
         <rect x="366" y="0" width="102" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="379" cy="14" r="3.5" fill="#f87171"/><text x="390" y="18" fill="#e6edf3">SQLAlchemy</text>
+        <circle cx="379" cy="14" r="3.5" fill="#38BDF8"/><text x="390" y="18" fill="#e6edf3">SQLAlchemy</text>
 
         <rect x="476" y="0" width="86" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="489" cy="14" r="3.5" fill="#fbbf24"/><text x="500" y="18" fill="#e6edf3">REST APIs</text>
+        <circle cx="489" cy="14" r="3.5" fill="#38BDF8"/><text x="500" y="18" fill="#e6edf3">REST APIs</text>
       </g>
     </g>
 
@@ -102,19 +102,19 @@
       <text x="0" y="12" class="sans" font-size="13" font-weight="600" fill="#8b949e">Data &amp; Cloud</text>
       <g transform="translate(128, -7)" class="mono" font-size="11.5">
         <rect x="0" y="0" width="124" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="13" cy="14" r="3.5" fill="#47a248"/><text x="24" y="18" fill="#e6edf3">MongoDB Atlas</text>
+        <circle cx="13" cy="14" r="3.5" fill="#38BDF8"/><text x="24" y="18" fill="#e6edf3">MongoDB Atlas</text>
 
         <rect x="132" y="0" width="106" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="145" cy="14" r="3.5" fill="#336791"/><text x="156" y="18" fill="#e6edf3">PostgreSQL</text>
+        <circle cx="145" cy="14" r="3.5" fill="#38BDF8"/><text x="156" y="18" fill="#e6edf3">PostgreSQL</text>
 
         <rect x="246" y="0" width="88" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="259" cy="14" r="3.5" fill="#ffca28"/><text x="270" y="18" fill="#e6edf3">Firebase</text>
+        <circle cx="259" cy="14" r="3.5" fill="#38BDF8"/><text x="270" y="18" fill="#e6edf3">Firebase</text>
 
         <rect x="342" y="0" width="76" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
         <circle cx="355" cy="14" r="3.5" fill="#f0f6fc"/><text x="366" y="18" fill="#e6edf3">Vercel</text>
 
         <rect x="426" y="0" width="78" height="28" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="439" cy="14" r="3.5" fill="#34d399"/><text x="450" y="18" fill="#e6edf3">Render</text>
+        <circle cx="439" cy="14" r="3.5" fill="#38BDF8"/><text x="450" y="18" fill="#e6edf3">Render</text>
       </g>
     </g>
 
@@ -125,22 +125,22 @@
       <text x="0" y="10" class="sans" font-size="13" font-weight="600" fill="#8b949e">Tools &amp; APIs</text>
       <g transform="translate(128, -9)" class="mono" font-size="11.5">
         <rect x="0" y="0" width="54" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="12" cy="13" r="3.5" fill="#f05032"/><text x="22" y="17" fill="#e6edf3">Git</text>
+        <circle cx="12" cy="13" r="3.5" fill="#38BDF8"/><text x="22" y="17" fill="#e6edf3">Git</text>
 
         <rect x="62" y="0" width="132" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="74" cy="13" r="3.5" fill="#38bdf8"/><text x="84" y="17" fill="#e6edf3">GitHub Actions</text>
+        <circle cx="74" cy="13" r="3.5" fill="#38BDF8"/><text x="84" y="17" fill="#e6edf3">GitHub Actions</text>
 
         <rect x="202" y="0" width="92" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="214" cy="13" r="3.5" fill="#fbbf24"/><text x="224" y="17" fill="#e6edf3">Razorpay</text>
+        <circle cx="214" cy="13" r="3.5" fill="#38BDF8"/><text x="224" y="17" fill="#e6edf3">Razorpay</text>
 
         <rect x="302" y="0" width="104" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="314" cy="13" r="3.5" fill="#a78bfa"/><text x="324" y="17" fill="#e6edf3">Gemini API</text>
+        <circle cx="314" cy="13" r="3.5" fill="#38BDF8"/><text x="324" y="17" fill="#e6edf3">Gemini API</text>
 
         <rect x="414" y="0" width="74" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="426" cy="13" r="3.5" fill="#34d399"/><text x="436" y="17" fill="#e6edf3">Vitest</text>
+        <circle cx="426" cy="13" r="3.5" fill="#38BDF8"/><text x="436" y="17" fill="#e6edf3">Vitest</text>
 
         <rect x="496" y="0" width="74" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-        <circle cx="508" cy="13" r="3.5" fill="#38bdf8"/><text x="518" y="17" fill="#e6edf3">Pytest</text>
+        <circle cx="508" cy="13" r="3.5" fill="#38BDF8"/><text x="518" y="17" fill="#e6edf3">Pytest</text>
       </g>
     </g>
   </g>

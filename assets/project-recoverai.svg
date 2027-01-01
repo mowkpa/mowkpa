@@ -5,8 +5,8 @@
       <stop offset="100%" stop-color="#111926"/>
     </linearGradient>
     <radialGradient id="recGlow" cx="78%" cy="48%" r="38%">
-      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.11"/>
-      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="recClip">
@@ -34,18 +34,18 @@
   <g clip-path="url(#recClip)">
     <rect x="0" y="0" width="880" height="258" fill="url(#recBg)"/>
     <rect x="0" y="0" width="880" height="258" fill="url(#recGlow)"/>
-    <rect x="0" y="0" width="880" height="2.5" fill="#fbbf24" opacity="0.85"/>
+    <rect x="0" y="0" width="880" height="2.5" fill="#38BDF8" opacity="0.85"/>
 
     <!-- Top Metadata Row -->
     <text x="30" y="34" class="mono" font-size="11.5" fill="#8b949e">// featured · fintech · ai  —  Razorpay.Buildathon</text>
 
     <g transform="translate(612, 18)">
-      <rect x="0" y="0" width="114" height="24" rx="12" fill="#16212c" stroke="#38bdf8" stroke-width="1"/>
-      <text x="57" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#38bdf8">16 pytest tests</text>
+      <rect x="0" y="0" width="114" height="24" rx="12" fill="#16212c" stroke="#38BDF8" stroke-width="1"/>
+      <text x="57" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#38BDF8">16 pytest tests</text>
 
-      <rect x="122" y="0" width="116" height="24" rx="12" fill="#272011" stroke="#fbbf24" stroke-width="1"/>
-      <circle class="pdot" cx="136" cy="12" r="3" fill="#fbbf24"/>
-      <text x="184" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#fbbf24">Buildathon</text>
+      <rect x="122" y="0" width="116" height="24" rx="12" fill="#102230" stroke="#38BDF8" stroke-width="1"/>
+      <circle class="pdot" cx="136" cy="12" r="3" fill="#38BDF8"/>
+      <text x="184" y="15.5" text-anchor="middle" class="mono" font-size="10.5" fill="#38BDF8">Buildathon</text>
     </g>
 
     <!-- Title + Description -->
@@ -61,16 +61,16 @@
       <text x="38" y="17" text-anchor="middle" class="mono" font-size="11" fill="#e6edf3">Next.js 14</text>
 
       <rect x="83" y="0" width="78" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-      <text x="122" y="17" text-anchor="middle" class="mono" font-size="11" fill="#38bdf8">TypeScript</text>
+      <text x="122" y="17" text-anchor="middle" class="mono" font-size="11" fill="#38BDF8">TypeScript</text>
 
       <rect x="168" y="0" width="66" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-      <text x="201" y="17" text-anchor="middle" class="mono" font-size="11" fill="#34d399">FastAPI</text>
+      <text x="201" y="17" text-anchor="middle" class="mono" font-size="11" fill="#38BDF8">FastAPI</text>
 
       <rect x="241" y="0" width="84" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
       <text x="283" y="17" text-anchor="middle" class="mono" font-size="11" fill="#c9d1d9">SQLAlchemy</text>
 
       <rect x="332" y="0" width="72" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
-      <text x="368" y="17" text-anchor="middle" class="mono" font-size="11" fill="#fbbf24">Razorpay</text>
+      <text x="368" y="17" text-anchor="middle" class="mono" font-size="11" fill="#38BDF8">Razorpay</text>
     </g>
 
     <!-- RIGHT: STATE MACHINE & LIVE LEDGER PANEL -->
@@ -78,30 +78,30 @@
       <rect x="0" y="0" width="384" height="162" rx="10" fill="#0b1016" stroke="#262c36"/>
 
       <!-- Panel Header -->
-      <circle class="pdot" cx="16" cy="18" r="3.5" fill="#34d399"/>
+      <circle class="pdot" cx="16" cy="18" r="3.5" fill="#38BDF8"/>
       <text x="28" y="21.5" class="mono" font-size="10.5" fill="#8b949e">deterministic state machine · policy v2.4</text>
 
       <!-- State Nodes Row -->
       <g transform="translate(16, 40)">
-        <line class="pipe" x1="74" y1="15" x2="94" y2="15" stroke="#38bdf8" stroke-width="1.6"/>
-        <line class="pipe" x1="168" y1="15" x2="188" y2="15" stroke="#fbbf24" stroke-width="1.6"/>
-        <line class="pipe" x1="262" y1="15" x2="282" y2="15" stroke="#34d399" stroke-width="1.6"/>
+        <line class="pipe" x1="74" y1="15" x2="94" y2="15" stroke="#38BDF8" stroke-width="1.6"/>
+        <line class="pipe" x1="168" y1="15" x2="188" y2="15" stroke="#38BDF8" stroke-width="1.6"/>
+        <line class="pipe" x1="262" y1="15" x2="282" y2="15" stroke="#38BDF8" stroke-width="1.6"/>
 
         <g class="s1">
-          <rect x="0" y="0" width="74" height="30" rx="6" fill="#2a141a" stroke="#f87171"/>
-          <text x="37" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#fca5a5">FAILED</text>
+          <rect x="0" y="0" width="74" height="30" rx="6" fill="#102230" stroke="#38BDF8"/>
+          <text x="37" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">FAILED</text>
         </g>
         <g class="s2">
-          <rect x="94" y="0" width="74" height="30" rx="6" fill="#102230" stroke="#38bdf8"/>
-          <text x="131" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#7dd3fc">ANALYZE</text>
+          <rect x="94" y="0" width="74" height="30" rx="6" fill="#102230" stroke="#38BDF8"/>
+          <text x="131" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">ANALYZE</text>
         </g>
         <g class="s3">
-          <rect x="188" y="0" width="74" height="30" rx="6" fill="#2a200e" stroke="#fbbf24"/>
-          <text x="225" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#fde68a">POLICY</text>
+          <rect x="188" y="0" width="74" height="30" rx="6" fill="#102230" stroke="#38BDF8"/>
+          <text x="225" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">POLICY</text>
         </g>
         <g class="s4">
-          <rect x="282" y="0" width="70" height="30" rx="6" fill="#0d261e" stroke="#34d399"/>
-          <text x="317" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#6ee7b7">DONE</text>
+          <rect x="282" y="0" width="70" height="30" rx="6" fill="#102230" stroke="#38BDF8"/>
+          <text x="317" y="19" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">DONE</text>
         </g>
       </g>
 
@@ -109,23 +109,23 @@
       <line x1="16" y1="84" x2="368" y2="84" stroke="#21262d"/>
 
       <g transform="translate(16, 102)" class="mono" font-size="10.5">
-        <circle cx="5" cy="-3.5" r="3" fill="#34d399"/>
+        <circle cx="5" cy="-3.5" r="3" fill="#38BDF8"/>
         <text x="15" y="0" fill="#e6edf3">TXN_0042</text>
         <text x="100" y="0" fill="#8b949e">₹4,999</text>
-        <rect x="236" y="-11" width="114" height="16" rx="4" fill="#0d261e" stroke="#238636" stroke-width="0.7"/>
-        <text x="293" y="0.5" text-anchor="middle" font-size="9.5" fill="#6ee7b7">AUTO-RECOVERED</text>
+        <rect x="236" y="-11" width="114" height="16" rx="4" fill="#102230" stroke="#237DA4" stroke-width="0.7"/>
+        <text x="293" y="0.5" text-anchor="middle" font-size="9.5" fill="#38BDF8">AUTO-RECOVERED</text>
 
-        <circle cx="5" cy="18.5" r="3" fill="#34d399"/>
+        <circle cx="5" cy="18.5" r="3" fill="#38BDF8"/>
         <text x="15" y="22" fill="#e6edf3">TXN_0088</text>
         <text x="100" y="22" fill="#8b949e">₹8,000</text>
-        <rect x="236" y="11" width="114" height="16" rx="4" fill="#0d261e" stroke="#238636" stroke-width="0.7"/>
-        <text x="293" y="22.5" text-anchor="middle" font-size="9.5" fill="#6ee7b7">AUTO-RECOVERED</text>
+        <rect x="236" y="11" width="114" height="16" rx="4" fill="#102230" stroke="#237DA4" stroke-width="0.7"/>
+        <text x="293" y="22.5" text-anchor="middle" font-size="9.5" fill="#38BDF8">AUTO-RECOVERED</text>
 
-        <circle cx="5" cy="40.5" r="3" fill="#fbbf24"/>
+        <circle cx="5" cy="40.5" r="3" fill="#38BDF8"/>
         <text x="15" y="44" fill="#e6edf3">TXN_RISK_001</text>
-        <text x="100" y="44" fill="#fbbf24">₹75,000</text>
-        <rect x="236" y="33" width="114" height="16" rx="4" fill="#2a200e" stroke="#fbbf24" stroke-width="0.7"/>
-        <text x="293" y="44.5" text-anchor="middle" font-size="9.5" fill="#fde68a">HUMAN REVIEW</text>
+        <text x="100" y="44" fill="#38BDF8">₹75,000</text>
+        <rect x="236" y="33" width="114" height="16" rx="4" fill="#102230" stroke="#38BDF8" stroke-width="0.7"/>
+        <text x="293" y="44.5" text-anchor="middle" font-size="9.5" fill="#38BDF8">HUMAN REVIEW</text>
       </g>
     </g>
   </g>

@@ -1,23 +1,79 @@
-<a href="https://github.com/mowkpa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Moksh, full-stack and AI developer. Open to full-stack and AI internships."></picture></a>
+<div align="center">
 
-<p align="center"><a href="https://github.com/mowkpa/mowkpa/issues/new"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reach-dark.svg"><img src="assets/reach-light.svg" width="54%" alt="Contact Moksh publicly on GitHub"></picture></a></p>
+<img src="./assets/hero.svg" width="880" alt="Moksh — Full-stack & AI developer" />
 
-<a href="https://github.com/mowkpa/Razorpay.Buildathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/recoverai-dark.svg"><img src="assets/recoverai-light.svg" width="100%" alt="RecoverAI checks simulated failed payments against policy, limits retries and routes exceptions to human review. Next.js, TypeScript, FastAPI and SQLAlchemy."></picture></a>
+<br />
 
-<p align="center"><a href="https://recoverai-mowkpa.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/Razorpay.Buildathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
+<a href="https://recoverai-mowkpa.vercel.app/"><img src="https://img.shields.io/badge/RecoverAI_Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=34d399" alt="RecoverAI Live demo" /></a>&nbsp;
+<a href="https://vite-project-sandy-one.vercel.app/"><img src="https://img.shields.io/badge/SlotSync_Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=34d399" alt="SlotSync Live demo" /></a>&nbsp;
+<a href="https://semester-3-end-term-project.vercel.app/"><img src="https://img.shields.io/badge/AI_Study_Companion_Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=34d399" alt="AI Study Companion Live demo" /></a>&nbsp;
+<a href="https://shopkart-mowkpa.vercel.app/"><img src="https://img.shields.io/badge/ShopKart_Live_Demo-0d1117?style=for-the-badge&logo=vercel&logoColor=34d399" alt="ShopKart Live demo" /></a>&nbsp;
+<a href="https://github.com/mowkpa?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-0d1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="All Repositories" /></a>
 
-<a href="https://github.com/mowkpa/Mern_EndTerm_Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/slotsync-dark.svg"><img src="assets/slotsync-light.svg" width="100%" alt="SlotSync prevents double bookings using MongoDB indexes. React, Express and Socket.IO."></picture></a>
+<br /><br />
 
-<p align="center"><a href="https://vite-project-sandy-one.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/Mern_EndTerm_Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
+<img src="./assets/terminal.svg" width="880" alt="Terminal overview of Moksh's pinned projects" />
 
-<a href="https://github.com/mowkpa/Semester-3-end-term-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/study-dark.svg"><img src="assets/study-light.svg" width="100%" alt="AI Study Companion turns notes into flashcards and quizzes with React, Gemini, Firebase Auth and Firestore."></picture></a>
+</div>
 
-<p align="center"><a href="https://semester-3-end-term-project.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/Semester-3-end-term-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
+<br />
 
-<a href="https://github.com/mowkpa/ShopKart"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shopkart-dark.svg"><img src="assets/shopkart-light.svg" width="100%" alt="ShopKart checks prices and stock and verifies Razorpay signatures against stored orders. React, Express and MongoDB. Guest demo simulates checkout."></picture></a>
+### Pinned Projects
 
-<p align="center"><a href="https://shopkart-mowkpa.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/live-dark.svg"><img src="assets/live-light.svg" width="34%" alt="Live demo"></picture></a> &nbsp; <a href="https://github.com/mowkpa/ShopKart"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.svg"><img src="assets/code-light.svg" width="34%" alt="Code"></picture></a></p>
+<div align="center">
 
-<a href="https://github.com/mowkpa?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Python, Node.js, Tailwind CSS, Git, pytest, Vitest, Supertest, SQLite"></picture></a>
+<a href="https://github.com/mowkpa/Razorpay.Buildathon">
+  <img src="./assets/project-recoverai.svg" width="880" alt="RecoverAI — Autonomous Revenue Recovery Platform" />
+</a>
 
-<a href="https://github.com/mowkpa/mowkpa/issues/new"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img src="assets/contact-light.svg" width="100%" alt="Start a public conversation with Moksh on GitHub"></picture></a>
+<br />
+
+<p align="center">
+  <a href="https://github.com/mowkpa/Mern_EndTerm_Project"><img src="./assets/project-slotsync.svg" width="49%" alt="SlotSync — Smart Campus Room & Lab Booking" /></a>
+  <a href="https://github.com/mowkpa/Semester-3-end-term-project"><img src="./assets/project-studycompanion.svg" width="49%" alt="AI Study Companion — Gemini AI Learning Workspace" /></a>
+</p>
+
+<br />
+
+<a href="https://github.com/mowkpa/ShopKart">
+  <img src="./assets/project-shopkart.svg" width="880" alt="ShopKart — Full-Stack E-Commerce Platform" />
+</a>
+
+<br />
+
+<sub>
+  Also on my profile:
+  <a href="https://github.com/mowkpa/codecrafters-shell-java"><strong>codecrafters-shell-java</strong></a> (Unix shell built in Java) ·
+  <a href="https://github.com/mowkpa/Trimester2_EndTermProj"><strong>Trimester2_EndTermProj</strong></a> (clean expense tracker) ·
+  <a href="https://github.com/mowkpa/portfolio"><strong>portfolio</strong></a> (personal portfolio site)
+</sub>
+
+</div>
+
+<br />
+
+### Stack
+
+<div align="center">
+
+<img src="./assets/stack.svg" width="880" alt="Tech Stack — Languages, Frontend, Backend, Data & Cloud, Tools & APIs" />
+
+</div>
+
+<br />
+
+### Activity
+
+<div align="center">
+
+<img src="./assets/skyline.svg" width="880" alt="3D Contribution Skyline — rebuilt daily by GitHub Actions" />
+
+<br /><br />
+
+<img src="./assets/snake.svg" width="880" alt="Animated Contribution Snake" />
+
+<br /><br />
+
+<img src="./assets/footer.svg" width="880" alt="Open to full-stack & AI internships" />
+
+</div>
